@@ -1,0 +1,3 @@
+google-genai
+python-binance
+requests
